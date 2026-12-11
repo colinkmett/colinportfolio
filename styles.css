@@ -1,0 +1,23 @@
+body { 
+  background-color: lightsteelblue;
+  font-family: monospace;
+  padding: 12px;
+}
+h1 {
+  font-style: bold;
+  color: crimson;
+}
+h2 {
+  color: crimson;
+}
+p {
+  margin: 5px;
+  color: white;
+}
+img {
+  width: 200px;
+  height: auto;
+}
+
+  
+  
